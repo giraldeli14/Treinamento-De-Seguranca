@@ -1,0 +1,304 @@
+fileFormatVersion: 2
+guid: 86dd61e8922cd4b419188b051dd548f2
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 1Mat
+    second: {fileID: 2100000, guid: 5b0c9f66a1337b34997687e9be4ea809, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 2Mat
+    second: {fileID: 2100000, guid: a70edcdb35de706499556accd277d511, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 3Mat
+    second: {fileID: 2100000, guid: 74b8162fc73e1c740a2d5e60da1c154f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 3d_asm.stp-1_BODY_57.stp-1-solid1Mat
+    second: {fileID: 2100000, guid: bd8eac370cf652041ac35c20f8679af5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 4Mat
+    second: {fileID: 2100000, guid: 4859b9293bcc18a448800d25a049c874, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: C_30_RK_3617rubber-1-solid1Mat
+    second: {fileID: 2100000, guid: 7161ffdc1d54bae4eb81dacfe3da4435, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: C_30_RK_3617washer-1-solid1Mat
+    second: {fileID: 2100000, guid: 3568e031bac9f1f4c9f7c1e1faec3843, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Drawing16.STEP-1-solid1Mat
+    second: {fileID: 2100000, guid: ffb04dd47d7625349b85129dba77d4e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M4____1Mat
+    second: {fileID: 2100000, guid: 14454b592474816428fc0f5fda20612e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M4____2Mat
+    second: {fileID: 2100000, guid: 23f50e4860bfb9f45a73970d20ea126b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M5____1Mat
+    second: {fileID: 2100000, guid: 9ebd5aa77faf34b4a8b5f2df93af4d17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M6____2Mat
+    second: {fileID: 2100000, guid: 71e5accb3f86b134cab4dca788c2f38b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _100M3FMat
+    second: {fileID: 2100000, guid: 8e7bc389d6525fc4ba9764fd4712c141, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _4V110-M5_-_Valve_BodyMat
+    second: {fileID: 2100000, guid: 02890c5b5954ca44bb4b7abf5abc37b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _DMSG_GNMat
+    second: {fileID: 2100000, guid: 362b8102b5ec6264f815b0caa35c8d5b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _F-M6X100FMat
+    second: {fileID: 2100000, guid: 48cf86d4d40b9e844b2d13efc4889b7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _GF200-06-Bowl.stp-1-solid1Mat
+    second: {fileID: 2100000, guid: 975f3794c3b1c2144afdee1c664dbdb5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _GFC200-06-Bracket.stp-1-solid1Mat
+    second: {fileID: 2100000, guid: 582bec9b27bce974a8d5590fce04cd1e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _GFC200-06-Cover.stp-1-solid1Mat
+    second: {fileID: 2100000, guid: c73d5f9aa333fbb468e178c728730cdc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _GFC200-06-Screw.stp-1-solid1Mat
+    second: {fileID: 2100000, guid: 7f085a33d08285d4da4139025f80f527, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _GFC200-06-Screw.stp-2-solid1Mat
+    second: {fileID: 2100000, guid: f200f17afb093c04fb7c22d4d8a82d25, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _GFR200-06F-Body.stp-1-solid1Mat
+    second: {fileID: 2100000, guid: 6527b92631d02ca41937df23751a21db, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _GR200-06(-J)-Seat.stp-1-solid1Mat
+    second: {fileID: 2100000, guid: a7138bd1cc14bcd44828fcc546c0405b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _SDA-20-_M6x1Mat
+    second: {fileID: 2100000, guid: 920f7b3dbe155ad4ea20af18f3701c6f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _SDAS-20x100-B100_rMat
+    second: {fileID: 2100000, guid: df088803466753d438918de8ea978550, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _SDAS-20x100100_bMat
+    second: {fileID: 2100000, guid: 0da00bf0881da6f448fcd43d5df5e07c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: __(__)1Mat
+    second: {fileID: 2100000, guid: 676a46a5b6a1c91428842c572d3c6e26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: __(__)2Mat
+    second: {fileID: 2100000, guid: dc4b3ceedb4b9384e9837bcbc948a195, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: __-__1Mat
+    second: {fileID: 2100000, guid: 657655a9589c8194fb50c5efa4a64ba5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: __-__1[1]Mat
+    second: {fileID: 2100000, guid: 8e18864f85bb4bd46a5074fe4e144d95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: __-__1[2]Mat
+    second: {fileID: 2100000, guid: 0328135991feee745a1aa6a8cf9906e9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: __-__3Mat
+    second: {fileID: 2100000, guid: 237abe666f153df4e9d379a199603bb7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: __-__4Mat
+    second: {fileID: 2100000, guid: 736645317fb29fb4aa6a0b77fee610fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: __1Mat
+    second: {fileID: 2100000, guid: c40567ea50d51e44b888e7b4d32ca388, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: __2Mat
+    second: {fileID: 2100000, guid: 0d0c09abfe4010d4bb1e7825180f8e29, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ____(%__)___________1Mat
+    second: {fileID: 2100000, guid: 5ce7be5ea0f94d0429c8108ece1718a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ____(%__)___________2Mat
+    second: {fileID: 2100000, guid: 4058d05605a1f8f46ba5db9d6d19b25d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ____(%____)__________1Mat
+    second: {fileID: 2100000, guid: 0b2eb46258fcf1043ac372f3a524b4bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sand94F7h8ycMat
+    second: {fileID: 2100000, guid: 571d0e712f1a53b4ab6cbd12d865a2a0, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

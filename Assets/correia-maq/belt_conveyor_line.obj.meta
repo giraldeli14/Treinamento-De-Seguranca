@@ -1,0 +1,299 @@
+fileFormatVersion: 2
+guid: 8a980cd8426591f4aa371f90155fe83f
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "JB190024K2069(\xC4\xAC\xC8\xCF)Mat"
+    second: {fileID: 2100000, guid: 71dfbe9bc77ee8c4a97b9f4d5edb5f94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "JB190024K2084(\xC4\xAC\xC8\xCF)Mat"
+    second: {fileID: 2100000, guid: 09eb58b55a51aeb4a893243fa848895e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "JB190024K8001(\xC4\xAC\xC8\xCF)Mat"
+    second: {fileID: 2100000, guid: edbb377c7cf845d4d88ab34e02e57ed7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "JB190024K8012(\xC4\xAC\xC8\xCF_\xB0\xB4\xBC\xD3\xB9\xA4_)Mat"
+    second: {fileID: 2100000, guid: 530ee9ee83d43c448bbcc47d2a16731d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8013Mat
+    second: {fileID: 2100000, guid: 2cb13742f2f55614da4bcaf5f947cb6c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "JB190024K8014(\xC4\xAC\xC8\xCF)Mat"
+    second: {fileID: 2100000, guid: 2be2bb4238dae864782b9bf4485a2b98, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8015Mat
+    second: {fileID: 2100000, guid: 6e96f3e9216492545b7d59454da1fe34, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8016Mat
+    second: {fileID: 2100000, guid: c7f8f35151bb3f5449f55339afb2cfc0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "JB190024K8017(\xC4\xAC\xC8\xCF_\xB0\xB4\xBC\xD3\xB9\xA4_)Mat"
+    second: {fileID: 2100000, guid: a06fef8534d58f346afa6f8a5242a64d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8018Mat
+    second: {fileID: 2100000, guid: cf5093c8b9a0df14981d29bd33677375, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8019Mat
+    second: {fileID: 2100000, guid: 5d88e9404fce54246adfefbc6ff63e5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8020Mat
+    second: {fileID: 2100000, guid: f8b2ae87f975ad448a23a1e099252e87, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8022Mat
+    second: {fileID: 2100000, guid: 66f8c73b0d0ca9f4c9623932a4f18953, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8023Mat
+    second: {fileID: 2100000, guid: 46ee28b7e1cba9b4c8656179b6378a71, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8024Mat
+    second: {fileID: 2100000, guid: bf25d018801495f4e9f7f098be411471, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8025Mat
+    second: {fileID: 2100000, guid: 2da75d76ed98f6d4ab3dca510edb683c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8026Mat
+    second: {fileID: 2100000, guid: c1c884d4754ef034085a72f7855b5418, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8027Mat
+    second: {fileID: 2100000, guid: 6f64aecc198f2ef449ae7daca59e737e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "JB190024K8029(\xC4\xAC\xC8\xCF)Mat"
+    second: {fileID: 2100000, guid: 6a36c51bb6135e744b8056f6e20a4195, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "JB190024K8032(\xC4\xAC\xC8\xCF)Mat"
+    second: {fileID: 2100000, guid: 76f73c56d158d0b46ac46dd565165648, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8033Mat
+    second: {fileID: 2100000, guid: ad16a914932e95243a8011e5ef0c909d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8034Mat
+    second: {fileID: 2100000, guid: 255a3445043a51748b8cd53a65238dcc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024K8035Mat
+    second: {fileID: 2100000, guid: bbc4cb3cc1cf93c42a92022c7259dcd1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "JB190024KA001(\xC4\xAC\xC8\xCF)Mat"
+    second: {fileID: 2100000, guid: 23c8339d7d9e21d4997785fb69a9b041, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JB190024KA044Mat
+    second: {fileID: 2100000, guid: 5578b8499c2b0444791bc6f09c89e53b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "PR-M51N3\xB6\xD4\xC9\xE4\xBF\xAA\xB9\xD8_\xBB\xF9\xB6\xF7\xCA\xBFMat"
+    second: {fileID: 2100000, guid: ee3ae06d8c480af4fa974d28d77ab1ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TTPA20T10250-B-P20Mat
+    second: {fileID: 2100000, guid: 3205c241463f9b3479d8f9e97a0470f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sgm7a_04a_a6c_baseMat
+    second: {fileID: 2100000, guid: 1defd0736f8e3ae4ca8a9d05b73ed6e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sgm7a_04a_a6c_keyMat
+    second: {fileID: 2100000, guid: 029862ec7a4103142a93ea225a9a9bb6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\xC9\xCF\xD2\xF8\xBB\xAC\xB9\xECMGN9C1R85Z0CMMat"
+    second: {fileID: 2100000, guid: c2b270ea5bd1c224a92a854d69fdd727, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\xC9\xCF\xD2\xF8\xBB\xAC\xBF\xE9MGN9CMat"
+    second: {fileID: 2100000, guid: 2a7dc3b1a8660f14ab423ab8e970c8f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\xE2\xF9\xBA\xCF\xB4\xEF\xB5\xC4BAY6202ZZ-SUSMat"
+    second: {fileID: 2100000, guid: 4b8196bf0fc91034a8d0be5edafd3400, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\xE2\xF9\xBA\xCF\xB4\xEF\xB5\xC4BLC01-B5-L15Mat"
+    second: {fileID: 2100000, guid: e557981a229339d47976600814a7d4be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\xE2\xF9\xBA\xCF\xB4\xEF\xB5\xC4EAJ01-L050-12-A-N-d14Mat"
+    second: {fileID: 2100000, guid: 86cc24ae6031e0e4690782a7c99e2f6c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\xE2\xF9\xBA\xCF\xB4\xEF\xB5\xC4ECJ31-L-050-44Mat"
+    second: {fileID: 2100000, guid: 15fccee21fb7eb04c853292b6a602451, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\xE2\xF9\xBA\xCF\xB4\xEF\xB5\xC4HAD36-M6-L12-EMat"
+    second: {fileID: 2100000, guid: 508af2a06cf1f934f841809caf867268, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\xE2\xF9\xBA\xCF\xB4\xEF\xB5\xC4M-ATBT-1800T10250-C-P50Mat"
+    second: {fileID: 2100000, guid: d520d961b4e8373499868c078df149e1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\xE2\xF9\xBA\xCF\xB4\xEF\xB5\xC4\xB4\xF8\xD6\xE1\xB3\xD0EVD21-22-T10250.Mat"
+    second: {fileID: 2100000, guid: 9537063cb7cc8b34480d5719f375dfd6, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
